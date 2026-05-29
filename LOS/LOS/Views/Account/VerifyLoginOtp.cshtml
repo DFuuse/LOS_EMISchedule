@@ -1,0 +1,27 @@
+﻿<link href="~/css/site.css" rel="stylesheet" />
+
+@model LOS.ViewModels.OtpViewModel
+
+@{
+    ViewData["Title"] = "Verify Login OTP";
+}
+
+<div class="auth-shell">
+    <form asp-action="VerifyLoginOtp" method="post" class="otp-card">
+        <h1>Verify login</h1>
+        <p>Enter the 6 digit OTP sent to your registered contact details.</p>
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <div class="mb-3">
+            <label asp-for="Otp" class="form-label"></label>
+            <input asp-for="Otp" class="form-control otp-input" maxlength="6" autocomplete="one-time-code" />
+            <span asp-validation-for="Otp" class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Verify OTP</button>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

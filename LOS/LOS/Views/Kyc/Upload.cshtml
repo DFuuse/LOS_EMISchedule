@@ -1,0 +1,123 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model LOS.ViewModels.KycUploadViewModel
+
+@{
+    ViewData["Title"] = "Upload KYC";
+}
+
+<div class="custom-card">
+    <h3>Upload KYC Document</h3>
+
+    @if (Model.AvailableDocumentTypes.Any())
+    {
+        <form asp-action="Upload" method="post" enctype="multipart/form-data">
+
+            <div class="mb-3">
+                <label class="form-label">Document Type</label>
+
+                <select asp-for="DocumentType" class="form-control">
+                    @foreach (var documentType in Model.AvailableDocumentTypes)
+                    {
+                        <option value="@documentType">
+                            @documentType
+                        </option>
+                    }
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Upload File</label>
+
+                <input asp-for="DocumentFile" type="file" class="form-control" accept=".pdf,.jpg,.jpeg,.png" />
+            </div>
+
+            <button type="submit" class="btn btn-primary">Upload</button>
+        </form>
+    }
+    else
+    {
+        <div class="alert alert-success">
+            All KYC documents are uploaded and locked.
+        </div>
+    }
+</div>
+
+<div class="custom-card">
+    <h3>KYC Document Status</h3>
+
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Document Type</th>
+                <th>Status</th>
+                <th>Uploaded On</th>
+                <th>View</th>
+                <th>Download</th>
+                @if (Model.ExistingDocuments.Any(x => x.VerificationStatus == "Rejected" || x.VerificationStatus == "Not Uploaded" 
+                || x.VerificationStatus == "Pending"))
+                {
+                    <th>Edit</th>
+                }
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var document in Model.ExistingDocuments)
+            {
+                var badgeClass = document.VerificationStatus == "Approved"
+                    ? "bg-success"
+                    : document.VerificationStatus == "Rejected"
+                        ? "bg-danger"
+                        : "bg-warning text-dark";
+
+                <tr>
+                    <td>@document.DocumentType</td>
+
+                    <td>
+                        <span class="badge @badgeClass">
+                            @document.VerificationStatus
+                        </span>
+
+                        @if (document.VerificationStatus == "Rejected" && !string.IsNullOrWhiteSpace(document.RejectionReason))
+                        {
+                            <div class="mt-2 text-danger">
+                                <b>Reason:</b> @document.RejectionReason
+                            </div>
+                        }
+                    </td>
+
+                    <td>
+                        @(document.UploadedOn?.ToString("dd-MMM-yyyy hh:mm tt") ?? "-")
+                    </td>
+
+                    <td>
+                        @if (!string.IsNullOrWhiteSpace(document.FilePath))
+                        {
+                            <a href="@document.FilePath" target="_blank" class="btn btn-sm btn-outline-primary">View</a>
+                        }
+                    </td>
+
+                    <td>
+                        @if (!string.IsNullOrWhiteSpace(document.FilePath))
+                        {
+                            <a href="@document.FilePath" download class="btn btn-sm btn-outline-secondary">Download</a>
+                        }
+                    </td>
+
+                     @if (document.VerificationStatus == "Rejected" || document.VerificationStatus == "Not Uploaded")
+                     {
+                        <td>
+                            <a asp-action="Upload" asp-route-documentType="@document.DocumentType" class="btn btn-sm btn-outline-dark">Edit</a>
+                        </td>
+                     }
+                    
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

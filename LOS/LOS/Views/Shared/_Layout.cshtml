@@ -1,0 +1,336 @@
+﻿@using Microsoft.AspNetCore.Identity
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - LOS</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css" />
+
+    <style>
+
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: 'Segoe UI', sans-serif;
+                background: #f4f8ff;
+                overflow-x: hidden;
+            }
+
+            .dashboard-container {
+                display: flex;
+                min-height: 100vh;
+            }
+
+
+            .sidebar {
+                width: 260px;
+                background: linear-gradient(180deg, #003566, #00509d);
+                color: white;
+                padding: 25px 18px;
+                position: fixed;
+                height: 100vh;
+                overflow-y: auto;
+            }
+
+            .logo {
+                text-align: center;
+                font-size: 32px;
+                font-weight: bold;
+                margin-bottom: 40px;
+                letter-spacing: 2px;
+                color: white;
+            }
+
+            .sidebar ul {
+                padding-left: 0;
+                list-style: none;
+            }
+
+            .sidebar ul li {
+                margin-bottom: 12px;
+            }
+
+            .sidebar ul li a {
+                text-decoration: none;
+                color: #e9f3ff;
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                padding: 14px 16px;
+                border-radius: 10px;
+                transition: 0.3s;
+                font-size: 15px;
+                font-weight: 500;
+            }
+
+            .sidebar ul li a:hover {
+                background: white;
+                color: #004b93;
+                transform: translateX(5px);
+            }
+
+            .sidebar ul li a i {
+                width: 20px;
+            }
+
+
+            .main-wrapper {
+                margin-left: 260px;
+                width: calc(100% - 260px);
+            }
+
+
+            .top-navbar {
+                height: 75px;
+                background: white;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 0 35px;
+                border-bottom: 1px solid #dbe8f6;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+                position: sticky;
+                top: 0;
+                z-index: 1000;
+            }
+
+            .page-title {
+                color: #003566;
+                font-size: 24px;
+                font-weight: 700;
+            }
+
+            .logout-btn {
+                background: #00509d;
+                color: white;
+                text-decoration: none;
+                padding: 10px 22px;
+                border-radius: 8px;
+                transition: 0.3s;
+                font-weight: 600;
+            }
+
+            .logout-btn:hover {
+                background: #003566;
+                color: white;
+            }
+
+
+            .page-content {
+                padding: 35px;
+            }
+
+
+            .custom-card {
+                background: white;
+                border-radius: 16px;
+                padding: 25px;
+                box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+                margin-bottom: 25px;
+            }
+
+            .menu-btn {
+                display: none;
+                background: #00509d;
+                color: white;
+                border: none;
+                padding: 10px 14px;
+                border-radius: 8px;
+                font-size: 20px;
+            }
+
+            @@media(max-width: 768px) {
+
+                .sidebar {
+                    position: fixed;
+                    left: -260px;
+                    top: 0;
+                    width: 260px;
+                    height: 100vh;
+                    z-index: 2000;
+                    transition: 0.3s ease;
+                }
+
+                    .sidebar.active {
+                        left: 0;
+                    }
+
+                .main-wrapper {
+                    margin-left: 0;
+                    width: 100%;
+                }
+
+                .top-navbar {
+                    padding: 0 18px;
+                    gap: 15px;
+                }
+
+                .menu-btn {
+                    display: block;
+                }
+
+                .page-title {
+                    font-size: 20px;
+                }
+
+                .logout-btn {
+                    padding: 9px 16px;
+                }
+            }
+
+    </style>
+</head>
+
+<body>
+
+    @if (User.Identity?.IsAuthenticated == true)
+    {
+        <div class="dashboard-container">
+
+            <aside class="sidebar">
+                <div class="logo">LOS</div>
+
+                <ul>
+                    @if (User.IsInRole("Customer"))
+                    {
+                        <li><a asp-controller="Customer" asp-action="Dashboard"><i class="fa-solid fa-house"></i>Dashboard</a></li>
+                        <li><a asp-controller="Customer" asp-action="Profile"><i class="fa-solid fa-user"></i>My Profile</a></li>
+                        <li><a asp-controller="Kyc" asp-action="Upload"><i class="fa-solid fa-file-upload"></i>Upload KYC</a></li>
+                        <li><a asp-controller="Loan" asp-action="MyLoans"><i class="fa-solid fa-hand-holding-dollar"></i>Apply Loan</a></li>
+                        <li><a asp-controller="Customer" asp-action="TrackStatus"><i class="fa-solid fa-chart-line"></i>Track Status</a></li>
+                        <li><a asp-controller="Cibil" asp-action="MyCibil"><i class="fa-solid fa-chart-pie"></i>CIBIL Report</a></li>
+                    }
+
+                    @if (User.IsInRole("Officer"))
+                    {
+                        <li><a asp-controller="Officer" asp-action="Dashboard"><i class="fa-solid fa-house"></i>Dashboard</a></li>
+                        <li><a asp-controller="Officer" asp-action="KycReviews"><i class="fa-solid fa-users"></i>Customer Details</a></li>
+                        <li><a asp-controller="Officer" asp-action="LoanApplications"><i class="fa-solid fa-clock"></i>Loan Applications</a></li>
+                        <li><a asp-controller="SanctionLetter" asp-action="Index"><i class="fa-solid fa-file-signature"></i>Sanction Letters</a></li>
+     
+                    }
+                </ul>
+            </aside>
+
+            <div class="main-wrapper">
+
+                <nav class="top-navbar">
+                    <button class="menu-btn" onclick="toggleSidebar()"><i class="fa-solid fa-bars"></i></button>
+
+                    <div class="page-title">
+                        @ViewData["Title"]
+                    </div>
+
+                    <form asp-controller="Account" asp-action="Logout" method="post">
+                        <button type="submit" class="logout-btn border-0">Logout</button>
+                    </form>
+                </nav>
+
+                <div class="page-content">
+
+                    @* @if (TempData["SuccessMessage"] != null)
+                    {
+                        <div class="alert alert-success alert-dismissible fade show" role="alert">
+                            @TempData["SuccessMessage"]
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    }
+
+                    @if (TempData["InfoMessage"] != null)
+                    {
+                        <div class="alert alert-info alert-dismissible fade show" role="alert">
+                            @TempData["InfoMessage"]
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    } *@
+
+                    @RenderBody()
+
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        <div class="public-page">
+
+            @* @if (TempData["SuccessMessage"] != null)
+            {
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                    @TempData["SuccessMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            }
+
+            @if (TempData["InfoMessage"] != null)
+            {
+                <div class="alert alert-info alert-dismissible fade show" role="alert">
+                    @TempData["InfoMessage"]
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            } *@
+
+            @RenderBody()
+        </div>
+    }
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <script>
+
+        toastr.options = {
+        "closeButton": true,
+        "progressBar": true,
+        "positionClass": "toast-top-right",
+        "timeOut": "3000"
+        };
+
+    </script>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <script>
+            toastr.success('@TempData["SuccessMessage"]');
+        </script>
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <script>
+            toastr.error('@TempData["ErrorMessage"]');
+        </script>
+    }
+
+    @if (TempData["InfoMessage"] != null)
+    {
+        <script>
+            toastr.info('@TempData["InfoMessage"]');
+        </script>
+    }
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+    <script>
+            function toggleSidebar() {
+                document.querySelector(".sidebar").classList.toggle("active");
+            }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model LOS.Models.Customer
+
+@{
+    ViewData["Title"] = "My Profile";
+}
+
+<div class="custom-card">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h3>My Profile</h3>
+
+        <a asp-action="EditProfile" class="btn btn-primary">Edit Profile</a>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6">
+            <p><b>Name:</b> @Model.FirstName @Model.LastName</p>
+            <p><b>Username:</b> @Model.UserName</p>
+            <p><b>Email:</b> @Model.Email</p>
+            <p><b>Mobile:</b> @Model.Mobile</p>
+            <p><b>Gender:</b> @Model.Gender</p>
+            <p><b>Date of Birth:</b> @(Model.DateOfBirth?.ToString("dd-MMM-yyyy") ?? "-")</p>
+        </div>
+
+        <div class="col-md-6">
+            <p><b>PAN:</b> @Model.PAN</p>
+            <p><b>Aadhaar:</b> @Model.AadhaarNo</p>
+            <p><b>Employment Type:</b> @Model.EmploymentType</p>
+            <p><b>Monthly Income:</b> ₹@Model.MonthlyIncome</p>
+            <p><b>Existing EMI:</b> ₹@(Model.ExistingEMI ?? 0)</p>
+            <p><b>Address:</b> @Model.Address</p>
+        </div>
+    </div>
+</div>

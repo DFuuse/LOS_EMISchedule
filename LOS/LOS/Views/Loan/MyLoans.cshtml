@@ -1,0 +1,69 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model List<LOS.Models.LoanDeals>
+
+@{
+    ViewData["Title"] = "My Loans";
+}
+
+<div class="custom-card">
+
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h3>My Loan Applications</h3>
+
+        <a asp-controller="Loan" asp-action="Apply" class="btn btn-primary">Apply Loan</a>
+    </div>
+
+    <table class="table table-bordered table-striped" id="mytable">
+        <thead>
+            <tr>
+                <th>Loan Id</th>
+                <th>Loan Type</th>
+                <th>Amount</th>
+                <th>Tenure</th>
+                <th>Application Status</th>
+                <th>Review Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var item in Model)
+            {
+                var reviewStatus = item.DealReviews?.ReviewStatus ?? "Pending";
+
+                <tr>
+                    <td>@item.LoanDealId</td>
+                    <td>@item.LoanType?.LoanTypeName</td>
+                    <td>₹@item.RequestedAmount</td>
+                    <td>@item.TenureMonths months</td>
+                    <td>@item.CurrentStatus</td>
+                    <td>@reviewStatus</td>
+
+                    <td>
+                        @if (item.CurrentStatus == "Pending" && reviewStatus == "Pending")
+                        {
+                            <a asp-action="EditLoans" asp-route-id="@item.LoanDealId" class="btn btn-sm btn-primary">Edit</a>
+                            <a asp-action="Delete" asp-route-id="@item.LoanDealId" class="btn btn-sm btn-danger">Delete</a>
+                        }
+                        else if (item.CurrentStatus == "Reviewed" && reviewStatus == "Rejected")
+                        {
+                            <a asp-action="Delete" asp-route-id="@item.LoanDealId" class="btn btn-sm btn-danger">Delete</a>
+                        }
+                        else
+                        {
+                            <span class="text-muted">
+                                No action allowed
+                            </span>
+                        }
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+</div>

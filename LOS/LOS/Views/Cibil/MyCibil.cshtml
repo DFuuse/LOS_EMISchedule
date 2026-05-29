@@ -1,0 +1,41 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model LOS.Models.CibilReport
+
+@{
+    ViewData["Title"] = "My CIBIL Report";
+}
+
+<div class="custom-card">
+    <h3>My CIBIL Report</h3>
+
+    @if (ViewBag.Message != null)
+    {
+        <div class="alert alert-warning">
+            @ViewBag.Message
+        </div>
+    }
+    else
+    {
+        <table class="table table-bordered">
+            <tr>
+                <th>PAN</th>
+                <td>@Model.PAN</td>
+            </tr>
+
+            <tr>
+                <th>CIBIL Score</th>
+                <td>@Model.CibilScore</td>
+            </tr>
+
+            <tr>
+                <th>Check Date</th>
+                <td>@Model.CheckDate.ToString("dd-MMM-yyyy hh:mm tt")</td>
+            </tr>
+        </table>
+    }
+</div>

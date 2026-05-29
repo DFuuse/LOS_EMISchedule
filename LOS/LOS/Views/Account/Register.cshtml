@@ -1,0 +1,175 @@
+﻿
+<link href="~/css/site.css" rel="stylesheet" />
+
+@model LOS.ViewModels.RegisterViewModel
+
+@{
+    ViewData["Title"] = "Customer Registration";
+}
+
+<div class="auth-shell">
+
+    <section class="register-panel">
+
+        <div class="register-left">
+
+            <p class="auth-kicker">
+                Loan Origination System
+            </p>
+
+            <h1>Create Your Account</h1>
+
+            <p>
+                Register to access loan applications,
+                eligibility tracking, document verification,
+                and real-time application status updates.
+            </p>
+
+            <div class="register-features">
+
+                <div class="feature-item">
+                    ✓ Secure OTP Verification
+                </div>
+
+                <div class="feature-item">
+                    ✓ Track Loan Status
+                </div>
+
+                <div class="feature-item">
+                    ✓ Upload KYC Documents
+                </div>
+
+                <div class="feature-item">
+                    ✓ Fast Eligibility Checks
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="register-right">
+
+            <form asp-action="Register" method="post" class="registration-form">
+                <h2>Customer Registration</h2>
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+                <div class="form-grid">
+
+                    <div>
+                        <label asp-for="FirstName" class="form-label">First Name</label>
+                        <input asp-for="FirstName" type="text" class="form-control" />
+                        <span asp-validation-for="FirstName" class="text-danger"></span>
+                    </div>
+
+                    <div>
+                        <label asp-for="LastName" class="form-label">Last Name</label>
+                        <input asp-for="LastName" type="text" class="form-control" />
+                        <span asp-validation-for="LastName" class="text-danger"></span>
+                    </div>
+
+                    <div>
+                        <label asp-for="UserName" class="form-label">User Name</label>
+                        <input asp-for="UserName" type="text" class="form-control" />
+                        <span asp-validation-for="UserName" class="text-danger"></span>
+                    </div>
+
+                    <div>
+                        <label asp-for="Email" class="form-label"></label>
+                        <input asp-for="Email" type="email" class="form-control" />
+                        <span asp-validation-for="Email" class="text-danger"></span>
+                    </div>
+
+                    <div>
+                        <label asp-for="Mobile" class="form-label">Contact No.</label>
+                        <input asp-for="Mobile" type="number" class="form-control" maxlength="10" />
+                        <span asp-validation-for="Mobile" class="text-danger"></span>
+                    </div>
+
+                    <div>
+                        <label asp-for="DateOfBirth" class="form-label">Date of Birth</label>
+                        <input asp-for="DateOfBirth" class="form-control" />
+                        <span asp-validation-for="DateOfBirth" class="text-danger"></span>
+                    </div>
+
+                    <div>
+                        <label asp-for="Gender" class="form-label"></label>
+
+                        <select asp-for="Gender" class="form-select">
+                            <option value="">Select gender</option>
+                            <option>Female</option>
+                            <option>Male</option>
+                            <option>Other</option>
+                            <option>Prefer not to say</option>
+                        </select>
+
+                        <span asp-validation-for="Gender" class="text-danger"></span>
+                    </div>
+
+                    <div>
+                        <label asp-for="EmploymentType" class="form-label">Employment Type</label>
+
+                        <select asp-for="EmploymentType" class="form-select">
+                            <option value="">Select employment type</option>
+                            <option>Salaried</option>
+                            <option>Self Employed</option>
+                            <option>Business Owner</option>
+                            <option>Student</option>
+                            <option>Retired</option>
+                        </select>
+
+                        <span asp-validation-for="EmploymentType" class="text-danger"></span>
+                    </div>
+
+                    <div>
+                        <label asp-for="MonthlyIncome" class="form-label">Monthly Income</label>
+                        <input asp-for="MonthlyIncome" type="number"  class="form-control" />
+                        <span asp-validation-for="MonthlyIncome" class="text-danger"></span>
+                    </div>
+
+                    <div>
+                        <label asp-for="ExistingEMI" class="form-label">Existing EMI</label>
+                        <input asp-for="ExistingEMI" type="number" class="form-control" />
+                        <span asp-validation-for="ExistingEMI" class="text-danger"></span>
+                    </div>
+
+                    <div>
+                        <label asp-for="AadhaarNo" class="form-label">Aadhaar No.</label>
+                        <input type="number" asp-for="AadhaarNo" class="form-control" maxlength="12" />
+                        <span asp-validation-for="AadhaarNo" class="text-danger"></span>
+                    </div>
+
+                    <div>
+                        <label asp-for="PAN" class="form-label">PAN No.</label>
+                        <input asp-for="PAN" class="form-control text-uppercase"maxlength="10" />
+                        <span asp-validation-for="PAN" class="text-danger"></span>
+                    </div>
+
+                    <div class="form-grid-span">
+                        <label asp-for="Address" class="form-label"></label>
+                        <textarea asp-for="Address" class="form-control" rows="3"></textarea>
+                        <span asp-validation-for="Address" class="text-danger"></span>
+                    </div>
+
+                    <div>
+                        <label asp-for="Password" class="form-label"></label>
+                        <input asp-for="Password" class="form-control" />
+                        <span asp-validation-for="Password" class="text-danger"></span>
+                    </div>
+
+                    <div>
+                        <label asp-for="ConfirmPassword" class="form-label">Confirm Password</label>
+                        <input asp-for="ConfirmPassword" class="form-control" />
+                        <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+                    </div>
+                </div>
+                <div class="form-actions">
+                    <a asp-action="Login"class="btn btn-outline-secondary">Back to Login</a>
+                    <button type="submit" class="btn btn-primary">Sign Up & Send OTP</button>
+                </div>
+            </form>
+        </div>
+    </section>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

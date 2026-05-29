@@ -1,0 +1,47 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model List<EMISchedule>
+@{
+    ViewBag.Title = "EMI Collection";
+}
+
+<h2>EMI Collection</h2>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Customer Name</th>
+            <th>Loan Account Id</th>
+            <th>Installment No</th>
+            <th>EMI Amount</th>
+            <th>Due Date</th>
+            <th>Paid Date</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @item.LoanAccount.Customer.FirstName
+                    @item.LoanAccount.Customer.LastName
+                </td>
+                <td>@item.LoanAccountId</td>
+                <td>@item.InstallmentNo</td>
+                <td>@item.EMIAmount</td>
+                <td>@item.DueDate.ToString("dd-MM-yyyy")</td>
+                <td>
+                    @(item.LoanPayments.OrderByDescending(p => p.PaymentDate)
+                                         .FirstOrDefault()?
+                                         .PaymentDate
+                                         .ToString("dd-MM-yyyy") ?? "-")
+                </td>
+                <td>@item.EMIStatus</td>
+            </tr>
+        }
+    </tbody>
+</table>

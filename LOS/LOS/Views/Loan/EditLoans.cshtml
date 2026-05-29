@@ -1,0 +1,122 @@
+﻿@model LOS.Models.LoanDeals
+
+@{
+    ViewData["Title"] = "Edit Loan Application";
+}
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-warning">
+        @ViewBag.Error
+    </div>
+}
+
+<div class="custom-card">
+    <h3>Edit Loan Application</h3>
+    <form asp-action="EditLoans" method="post">
+        <input type="hidden" asp-for="LoanDealId" />
+        <div class="mb-3">
+            <label class="form-label">Loan Type</label>
+            <select asp-for="LoanTypeId" class="form-control" id="LoanTypeId">
+                <option value="">Select Loan Type</option>
+
+                @foreach (var item in ViewBag.LoanTypes)
+                {
+                    <option value="@item.LoanTypeId" data-interest="@item.InterestRate">
+                        @item.LoanTypeName
+                    </option>
+                }
+            </select>
+            <span asp-validation-for="LoanTypeId" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="RequestedAmount" class="form-label">Amount</label>
+            <input type="number" asp-for="RequestedAmount" class="form-control" id="RequestedAmount" placeholder="Eligible Amount ₹@ViewBag.EligibleLoanAmount" />
+            <span asp-validation-for="RequestedAmount" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="TenureMonths" class="form-label">Tenure Months</label>
+
+            <select asp-for="TenureMonths" class="form-select" id="TenureMonths">
+                <option value="">Select Tenure Months</option>
+                <option value="12">12 Months</option>
+                <option value="24">24 Months</option>
+                <option value="36">36 Months</option>
+                <option value="60">60 Months</option>
+                <option value="100">100 Months</option>
+                <option value="120">120 Months</option>
+                <option value="150">150 Months</option>
+                <option value="200">200 Months</option>
+            </select>
+            <span asp-validation-for="TenureMonths" class="text-danger"></span>
+        </div>
+
+        <input type="hidden" asp-for="InterestRate" id="InterestRate" />
+        <input type="hidden" asp-for="EMIAmount" id="EMIAmount" />
+
+        <div id="emiCard" class="custom-card mt-3" style="display:none;">
+            <h4>Loan EMI Summary</h4>
+
+            <p>Requested Amount: ₹<span id="summaryAmount"></span></p>
+            <p>Interest Rate: <span id="summaryInterest"></span>%</p>
+            <p>Tenure: <span id="summaryTenure"></span> months</p>
+            <p>Monthly EMI: ₹<span id="summaryEMI"></span></p>
+            <p>Total Payable Amount: ₹<span id="summaryTotal"></span></p>
+            <p>Total Interest: ₹<span id="summaryTotalInterest"></span></p>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Update</button>
+        <a asp-action="MyLoans" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        function calculateEMI() {
+
+            let amount = parseFloat($("#RequestedAmount").val());
+            let tenure = parseInt($("#TenureMonths").val());
+            let interestRate = parseFloat($("#LoanTypeId option:selected").data("interest"));
+
+            if (amount==" " || tenure==" " ||interestRate==undefined) {
+                $("#emiCard").hide();
+                return;
+            }
+
+            let monthlyInterest = interestRate / 12 / 100;
+
+            let emi = amount * monthlyInterest * Math.pow(1 + monthlyInterest, tenure)
+                / (Math.pow(1 + monthlyInterest, tenure) - 1);
+
+            let totalPayable = emi * tenure;
+            let totalInterest = totalPayable - amount;
+
+            $("#InterestRate").val(interestRate.toFixed(2));
+            $("#EMIAmount").val(emi.toFixed(2));
+
+            $("#summaryAmount").text(amount.toFixed(2));
+            $("#summaryInterest").text(interestRate.toFixed(2));
+            $("#summaryTenure").text(tenure);
+            $("#summaryEMI").text(emi.toFixed(2));
+            $("#summaryTotal").text(totalPayable.toFixed(2));
+            $("#summaryTotalInterest").text(totalInterest.toFixed(2));
+            $("#emiCard").show();
+        }
+
+        $("#LoanTypeId, #TenureMonths").change(function () {
+            calculateEMI();
+        });
+
+        $("#RequestedAmount").on("input", function () {
+            calculateEMI();
+        });
+
+        $(document).ready(function () {
+            calculateEMI();
+        });
+    </script>
+}

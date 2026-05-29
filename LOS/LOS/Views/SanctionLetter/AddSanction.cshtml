@@ -1,0 +1,45 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+<h2>Add Sanction Letter</h2>
+
+@model SanctionLetter
+
+<form method="post">
+
+    Select Customer
+
+    <select asp-for="LoanDealId" class="form-control" asp-items="ViewBag.Customers"
+            onchange="this.form.action='/SanctionLetter/LoadDetails'; this.form.submit();">
+        <option value="">--Select Customer--</option>
+    </select>
+
+    <br />
+
+    Loan Amount
+    <input type="text" id="loanAmount" readonly asp-for="LoanAmount" class="form-control" />
+    <br />
+
+    Interest Rate
+    <input type="text" id="interestRate" readonly asp-for="InterestRate" class="form-control" />
+    <br />
+
+    Tenure Months
+    <input type="text" id="tenureMonths" readonly asp-for="TenureMonths" class="form-control" />
+    <br />
+
+    EMI Amount
+    <input type="text" id="emiAmount" readonly asp-for="EMIAmount" class="form-control" />
+    <br />
+
+    <input type="submit" value="Generate Sanction" formaction="/SanctionLetter/AddSanction" class="btn btn-primary" />
+
+</form>
+<br />
+<a class="btn btn-secondary btn-sm" asp-action="Index" asp-controller="SanctionLetter"> go back to list</a>
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>

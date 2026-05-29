@@ -1,0 +1,485 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\views\\emischedule\\pendingpayment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\views\\emischedule\\pendingpayment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\services\\emischeduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\services\\emischeduleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\views\\emischedule\\emicollection.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\views\\emischedule\\emicollection.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\controllers\\emischedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\controllers\\emischedulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\models\\emischedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\models\\emischedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\models\\loanpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\models\\loanpayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\models\\loantype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\models\\loantype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\views\\emischedule\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\views\\emischedule\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\interfaces\\iemischedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\interfaces\\iemischedule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\models\\loanaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\models\\loanaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\controllers\\scorecardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\controllers\\scorecardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\views\\scorecard\\myscorecard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\views\\scorecard\\myscorecard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\services\\loandealservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\services\\loandealservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\controllers\\loancontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\models\\loandeals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\models\\loandeals.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\models\\interestaccrual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\models\\interestaccrual.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\models\\penaltycharge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\models\\penaltycharge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|e:\\.net\\los_emischedule-main\\los\\los\\models\\foreclosurerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D40EC85A-AF75-72EA-E07B-A85DE2DD4160}|LOS\\LOS.csproj|solutionrelative:los\\models\\foreclosurerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 511,
+          "SelectedChildIndex": 25,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e506b91c-c606-466a-90a9-123d1d1e12b3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f53-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PendingPayment.cshtml",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Views\\EMISchedule\\PendingPayment.cshtml",
+              "RelativeDocumentMoniker": "LOS\\Views\\EMISchedule\\PendingPayment.cshtml",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Views\\EMISchedule\\PendingPayment.cshtml",
+              "RelativeToolTip": "LOS\\Views\\EMISchedule\\PendingPayment.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T17:56:03.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoanType.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\LoanType.cs",
+              "RelativeDocumentMoniker": "LOS\\Models\\LoanType.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\LoanType.cs",
+              "RelativeToolTip": "LOS\\Models\\LoanType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T17:52:06.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmiCollection.cshtml",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Views\\EMISchedule\\EmiCollection.cshtml",
+              "RelativeDocumentMoniker": "LOS\\Views\\EMISchedule\\EmiCollection.cshtml",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Views\\EMISchedule\\EmiCollection.cshtml",
+              "RelativeToolTip": "LOS\\Views\\EMISchedule\\EmiCollection.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T17:47:02.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EMIScheduleController.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Controllers\\EMIScheduleController.cs",
+              "RelativeDocumentMoniker": "LOS\\Controllers\\EMIScheduleController.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Controllers\\EMIScheduleController.cs",
+              "RelativeToolTip": "LOS\\Controllers\\EMIScheduleController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAADwvx0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T04:07:15.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EMIScheduleService.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Services\\EMIScheduleService.cs",
+              "RelativeDocumentMoniker": "LOS\\Services\\EMIScheduleService.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Services\\EMIScheduleService.cs",
+              "RelativeToolTip": "LOS\\Services\\EMIScheduleService.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAswLwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T17:38:38.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoanPayment.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\LoanPayment.cs",
+              "RelativeDocumentMoniker": "LOS\\Models\\LoanPayment.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\LoanPayment.cs",
+              "RelativeToolTip": "LOS\\Models\\LoanPayment.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA8wCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T03:47:11.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Program.cs",
+              "RelativeDocumentMoniker": "LOS\\Program.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Program.cs",
+              "RelativeToolTip": "LOS\\Program.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAowHsAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T17:46:27.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "LOS\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "LOS\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAIwG8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T15:39:35.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EMISchedule.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\EMISchedule.cs",
+              "RelativeDocumentMoniker": "LOS\\Models\\EMISchedule.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\EMISchedule.cs",
+              "RelativeToolTip": "LOS\\Models\\EMISchedule.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwCAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T03:44:36.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IEMISchedule.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Interfaces\\IEMISchedule.cs",
+              "RelativeDocumentMoniker": "LOS\\Interfaces\\IEMISchedule.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Interfaces\\IEMISchedule.cs",
+              "RelativeToolTip": "LOS\\Interfaces\\IEMISchedule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T04:05:54.525Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Views\\EMISchedule\\Index.cshtml",
+              "RelativeDocumentMoniker": "LOS\\Views\\EMISchedule\\Index.cshtml",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Views\\EMISchedule\\Index.cshtml",
+              "RelativeToolTip": "LOS\\Views\\EMISchedule\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T04:15:34.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ScoreCardController.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Controllers\\ScoreCardController.cs",
+              "RelativeDocumentMoniker": "LOS\\Controllers\\ScoreCardController.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Controllers\\ScoreCardController.cs",
+              "RelativeToolTip": "LOS\\Controllers\\ScoreCardController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T04:07:30.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\appsettings.json",
+              "RelativeDocumentMoniker": "LOS\\appsettings.json",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\appsettings.json",
+              "RelativeToolTip": "LOS\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-29T15:34:29.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MyScoreCard.cshtml",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Views\\ScoreCard\\MyScoreCard.cshtml",
+              "RelativeDocumentMoniker": "LOS\\Views\\ScoreCard\\MyScoreCard.cshtml",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Views\\ScoreCard\\MyScoreCard.cshtml",
+              "RelativeToolTip": "LOS\\Views\\ScoreCard\\MyScoreCard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T04:16:15.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoanAccount.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\LoanAccount.cs",
+              "RelativeDocumentMoniker": "LOS\\Models\\LoanAccount.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\LoanAccount.cs",
+              "RelativeToolTip": "LOS\\Models\\LoanAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T15:07:30.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoanDealService.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Services\\LoanDealService.cs",
+              "RelativeDocumentMoniker": "LOS\\Services\\LoanDealService.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Services\\LoanDealService.cs",
+              "RelativeToolTip": "LOS\\Services\\LoanDealService.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAgwOcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:52:00.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoanController.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Controllers\\LoanController.cs",
+              "RelativeDocumentMoniker": "LOS\\Controllers\\LoanController.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Controllers\\LoanController.cs",
+              "RelativeToolTip": "LOS\\Controllers\\LoanController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T17:51:35.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "LOS\\Models\\Customer.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\Customer.cs",
+              "RelativeToolTip": "LOS\\Models\\Customer.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAQwFIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T15:26:48.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoanDeals.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\LoanDeals.cs",
+              "RelativeDocumentMoniker": "LOS\\Models\\LoanDeals.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\LoanDeals.cs",
+              "RelativeToolTip": "LOS\\Models\\LoanDeals.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA4wCEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T15:27:46.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "LOS\\Models\\Ticket.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\Ticket.cs",
+              "RelativeToolTip": "LOS\\Models\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T15:22:27.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "InterestAccrual.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\InterestAccrual.cs",
+              "RelativeDocumentMoniker": "LOS\\Models\\InterestAccrual.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\InterestAccrual.cs",
+              "RelativeToolTip": "LOS\\Models\\InterestAccrual.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T15:12:59.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PenaltyCharge.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\PenaltyCharge.cs",
+              "RelativeDocumentMoniker": "LOS\\Models\\PenaltyCharge.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\PenaltyCharge.cs",
+              "RelativeToolTip": "LOS\\Models\\PenaltyCharge.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwB0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T15:14:32.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ForeclosureRequest.cs",
+              "DocumentMoniker": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\ForeclosureRequest.cs",
+              "RelativeDocumentMoniker": "LOS\\Models\\ForeclosureRequest.cs",
+              "ToolTip": "E:\\.Net\\LOS_EMISchedule-main\\LOS\\LOS\\Models\\ForeclosureRequest.cs",
+              "RelativeToolTip": "LOS\\Models\\ForeclosureRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T04:28:51.756Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 241,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

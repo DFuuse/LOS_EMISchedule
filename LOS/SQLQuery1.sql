@@ -1,0 +1,139 @@
+INSERT INTO [LOS].[dbo].[LoanDeals]
+(
+    [CustomerId],
+    [RequestedAmount],
+    [CurrentStatus],
+    [LoanTypeId],
+    [TenureMonths],
+    [CreatedAt],
+    [ModifyAt],
+    [EMIAmount],
+    [InterestRate],
+    [BankAccountNo],
+    [BankName],
+    [IFSCCode],
+    [PrefferedDate]
+)
+VALUES
+(
+    2,
+    500000,
+    'Pending',
+    1,
+    60,
+    GETDATE(),
+    GETDATE(),
+    11250,
+    10.5,
+    '123456789012',
+    'HDFC Bank',
+    'HDFC0001234',
+    5
+),
+(
+    3,
+    300000,
+    'Approved',
+    2,
+    36,
+    GETDATE(),
+    GETDATE(),
+    9800,
+    9.2,
+    '987654321098',
+    'ICICI Bank',
+    'ICIC0005678',
+    10
+);
+
+
+INSERT INTO [LOS].[dbo].[LoanTypes]
+(
+    [LoanTypeName],
+    [InterestRate]
+)
+VALUES
+(
+    'Home Loan',
+    8.5
+),
+(
+    'Car Loan',
+    9.2
+),
+(
+    'Personal Loan',
+    12.5
+);
+
+INSERT INTO [LOS].[dbo].[LoanAccounts]
+(
+    [LoanDealId],
+    [CustomerId],
+    [LoanAccountNo],
+    [OutstandingPrincipal],
+    [LoanStatus],
+    [CreatedDate],
+    [GeneratedInstallments],
+    [RemainingTenureMonths]
+)
+VALUES
+(
+    1,
+    2,
+    'LN20260001',
+    500000,
+    'Active',
+    GETDATE(),
+    1,
+    59
+),
+(
+    2,
+    3,
+    'LN20260002',
+    300000,
+    'Active',
+    GETDATE(),
+    1,
+    35
+);
+
+INSERT INTO [LOS].[dbo].[EMISchedules]
+(
+    [LoanAccountId],
+    [InstallmentNo],
+    [DueDate],
+    [EMIAmount],
+    [PrincipalAmount],
+    [InterestAmount],
+    [OpeningBalance],
+    [ClosingBalance],
+    [CreatedDate],
+    [EMIStatus]
+)
+VALUES
+(
+    3,
+    1,
+    '2026-06-15',
+    12500,
+    9000,
+    3500,
+    500000,
+    491000,
+    GETDATE(),
+    'Pending'
+),
+(
+    4,
+    1,
+    '2026-06-20',
+    8500,
+    6500,
+    2000,
+    300000,
+    293500,
+    GETDATE(),
+    'Pending'
+);

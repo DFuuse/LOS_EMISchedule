@@ -1,0 +1,5 @@
+﻿[24-05-2026 21:17:12] SqlException: Invalid column name 'EMIAmount'.
+Invalid column name 'InterestRate'.
+Invalid column name 'RejectionReason'.
+[28-05-2026 23:28:39] InvalidOperationException: Endpoint LOS.Controllers.OfficerController.Dashboard (LOS) contains authorization metadata, but a middleware was not found that supports authorization.
+Configure your application startup by adding app.UseAuthorization() in the application startup code. If there are calls to app.UseRouting() and app.UseEndpoints(...), the call to app.UseAuthorization() must go between them.

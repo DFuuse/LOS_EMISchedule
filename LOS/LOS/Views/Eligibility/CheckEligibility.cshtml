@@ -1,0 +1,104 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model LOS.Models.EligibilityResult
+
+@{
+    ViewData["Title"] = "Check Eligibility";
+}
+
+<div class="custom-card">
+    <h3>Eligibility Details</h3>
+
+    <p>
+        <b>Customer Name:</b>
+        @Model.Customer?.FirstName @Model.Customer?.LastName
+    </p>
+
+    <p>
+        <b>Email:</b>
+        @Model.Customer?.Email
+    </p>
+
+    <p>
+        <b>CIBIL Score:</b>
+        @Model.CibilScore
+    </p>
+
+    <p>
+        <b>Eligibility Status:</b>
+
+        @if (Model.ReviewStatus == "Eligible")
+        {
+            <span class="badge bg-success">Eligible</span>
+        }
+        else if (Model.ReviewStatus == "Not Eligible")
+        {
+            <span class="badge bg-danger">Not Eligible</span>
+        }
+        else
+        {
+            <span class="badge bg-warning text-dark">Pending</span>
+        }
+    </p>
+
+    @if (!string.IsNullOrEmpty(Model.RejectionReason))
+    {
+        <p>
+            <b>Rejection Reason:</b>
+            @Model.RejectionReason
+        </p>
+    }
+</div>
+
+@if (Model.ReviewStatus == "Pending")
+{
+    <div class="custom-card">
+        <h3>Manual Review</h3>
+
+        <form asp-action="Approve" method="post" class="d-inline">
+            <input type="hidden" name="eligibilityId" value="@Model.EligibilityId" />
+            <button type="submit" class="btn btn-success" onclick="return confirm('Are you sure you want to approve this customer?')">
+                Approve
+            </button>
+        </form>
+        <button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#rejectModal"> Reject </button>
+    </div>
+
+    <div class="modal fade" id="rejectModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <form asp-action="Reject" method="post">
+                    <div class="modal-header">
+                        <h5 class="modal-title">
+                            Reject Eligibility
+                        </h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+
+                    <div class="modal-body">
+                        <input type="hidden" name="eligibilityId" value="@Model.EligibilityId" />
+                        <label class="form-label">Rejection Reason</label>
+                        <textarea name="rejectionReason" class="form-control" rows="4" required></textarea>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="submit" class="btn btn-danger">Submit</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+}
+else
+{
+    <div class="custom-card">
+        <p class="mb-0">
+            Eligibility decision is already completed.
+        </p>
+    </div>
+}
+
+<a asp-controller="Officer" asp-action="KycDetails" asp-route-customerId="@Model.CustomerId" class="btn btn-secondary">Back</a>

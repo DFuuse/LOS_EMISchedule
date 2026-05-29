@@ -1,0 +1,58 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<link href="~/css/site.css" rel="stylesheet" />
+@model List<LOS.ViewModels.TrackStatusViewModel>
+
+@{
+    ViewData["Title"] = "Track Status";
+}
+
+<div class="custom-card">
+    <h3>Track Application Status</h3>
+
+    <div class="status-timeline">
+
+        @for (int i = 0; i < Model.Count; i++)
+        {
+            var step = Model[i];
+
+            <div class="status-step @(step.IsCompleted ? "completed" : step.IsRejected ? "rejected" : "pending")">
+
+                <div class="status-icon">
+                    @if (step.IsCompleted)
+                    {
+                        <span>✓</span>
+                    }
+                    else if (step.IsRejected)
+                    {
+                        <span>✕</span>
+                    }
+                    else
+                    {
+                        <span>@(i + 1)</span>
+                    }
+                </div>
+
+                <div class="status-content">
+                    <h5>@step.Title</h5>
+
+                    <p>
+                        <b>Status:</b>
+                        <span class="status-label">
+                            @step.Status
+                        </span>
+                    </p>
+
+                    <p class="status-message">
+                        @step.Message
+                    </p>
+                </div>
+
+            </div>
+        }
+
+    </div>
+</div>
