@@ -20,11 +20,12 @@ namespace LOS.Services
         public List<EMISchedule> FetchEmiUser(int customerId)
         {
             var data = db.EMISchedules
-                            .Include(e => e.LoanAccount)
-                            .ThenInclude(l => l.LoanDeal)
-                            .Where(e => e.LoanAccount.CustomerId == customerId)
-                            .OrderBy(e => e.InstallmentNo)
-                            .ToList();
+                    .Include(e => e.LoanAccount)
+                    .ThenInclude(la => la.LoanDeal)
+                    .ThenInclude(ld => ld.LoanType)
+                    .Where(e => e.LoanAccount.CustomerId == customerId)
+                    .OrderBy(e => e.InstallmentNo)
+                    .ToList();
 
             return data;
         }

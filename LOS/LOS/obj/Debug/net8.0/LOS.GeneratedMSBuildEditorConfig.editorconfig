@@ -78,12 +78,12 @@ build_metadata.AdditionalFiles.CssScope =
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRU1JU2NoZWR1bGVcRW1pQ29sbGVjdGlvbi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/.Net/LOS_EMISchedule-main/LOS/LOS/Views/EMISchedule/Index.cshtml]
-build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRU1JU2NoZWR1bGVcSW5kZXguY3NodG1s
-build_metadata.AdditionalFiles.CssScope = 
-
 [E:/.Net/LOS_EMISchedule-main/LOS/LOS/Views/EMISchedule/PendingPayment.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRU1JU2NoZWR1bGVcUGVuZGluZ1BheW1lbnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[E:/.Net/LOS_EMISchedule-main/LOS/LOS/Views/EMISchedule/UserEMISchedules.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRU1JU2NoZWR1bGVcVXNlckVNSVNjaGVkdWxlcy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [E:/.Net/LOS_EMISchedule-main/LOS/LOS/Views/Home/Index.cshtml]

@@ -63,5 +63,10 @@ namespace LOS.Services
             If you did not request this OTP, please ignore this email.
                ";
         }
+
+        public void SendEMIReminder(string customerName, string toEmail, decimal emiAmount, DateTime dueDate)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

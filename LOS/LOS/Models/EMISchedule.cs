@@ -41,5 +41,7 @@ namespace LOS.Models
 
         public List<LoanPayment> LoanPayments { get; set; }
         public List<PenaltyCharge> PenaltyCharges { get; set; }
+
+
     }
 }

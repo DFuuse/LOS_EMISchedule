@@ -5,33 +5,127 @@
 }
 @model List<EMISchedule>
 
-<h2>Pending Payments</h2>
 
-<table class="table table-bordered table-striped">
-    <thead>
-        <tr>
-            <th>Customer Name</th>
-            <th>Loan Account Id</th>
-            <th>Installment No</th>
-            <th>EMI Amount</th>
-            <th>Due Date</th>
-            <th>Status</th>
-        </tr>
-    </thead>
-    <tbody>
-        @foreach (var item in Model)
-        {
+
+<style>
+    .payment-container {
+        background: #fff;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        margin-top: 20px;
+    }
+
+    .page-title {
+        color: #0d6efd;
+        font-weight: 700;
+        margin-bottom: 20px;
+    }
+
+    .payment-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    .payment-table thead {
+        background: #0d6efd;
+        color: white;
+    }
+
+    .payment-table th {
+        padding: 14px;
+        text-align: center;
+        font-weight: 600;
+    }
+
+    .payment-table td {
+        padding: 12px;
+        text-align: center;
+        border-bottom: 1px solid #e9ecef;
+    }
+
+    .payment-table tbody tr:nth-child(even) {
+        background-color: #f8f9fa;
+    }
+
+    .payment-table tbody tr:hover {
+        background-color: #eef5ff;
+        transition: 0.2s;
+    }
+
+    .amount {
+        font-weight: 600;
+        color: #198754;
+    }
+
+    .status-badge {
+        background: #fff3cd;
+        color: #664d03;
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    .dataTables_wrapper {
+        margin-top: 15px;
+    }
+</style>
+
+<div class="payment-container">
+
+    <h2 class="page-title">Pending Payments</h2>
+
+    <table id="pendingTable" class="payment-table">
+        <thead>
             <tr>
-                <td>
-                    @item.LoanAccount.Customer.FirstName
-                    @item.LoanAccount.Customer.LastName
-                </td>
-                <td>@item.LoanAccountId</td>
-                <td>@item.InstallmentNo</td>
-                <td>@item.EMIAmount</td>
-                <td>@item.DueDate.ToString("dd-MM-yyyy")</td>
-                <td>@item.EMIStatus</td>
+                <th>Customer Name</th>
+                <th>Loan Account ID</th>
+                <th>Installment No</th>
+                <th>EMI Amount</th>
+                <th>Due Date</th>
+                <th>Status</th>
             </tr>
-        }
-    </tbody>
-</table>
+        </thead>
+
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>
+                        @item.LoanAccount.Customer.FirstName
+                        @item.LoanAccount.Customer.LastName
+                    </td>
+
+                    <td>@item.LoanAccount.LoanAccountNo</td>
+                    <td>@item.InstallmentNo</td>
+
+                    <td class="amount">
+                        ₹ @item.EMIAmount
+                    </td>
+
+                    <td>
+                        @item.DueDate.ToString("dd-MM-yyyy")
+                    </td>
+
+                    <td>
+                        <span class="status-badge">
+                            @item.EMIStatus
+                        </span>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+</div>
+
+<link rel="stylesheet" href="https://cdn.datatables.net/2.3.8/css/dataTables.dataTables.min.css" />
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.datatables.net/2.3.8/js/dataTables.min.js"></script>
+
+<script>
+    $(function () {
+    var table = new DataTable('#pendingTable');
+    });
+</script>

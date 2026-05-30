@@ -1,0 +1,147 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model List<EMISchedule>
+
+
+<style>
+    .emi-container {
+        background: #ffffff;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        margin-top: 20px;
+    }
+
+    .emi-table {
+        width: 100%;
+        border-collapse: collapse;
+        overflow: hidden;
+        border-radius: 10px;
+    }
+
+        .emi-table thead {
+            background: #0d6efd;
+            color: white;
+        }
+
+        .emi-table th {
+            padding: 14px;
+            font-weight: 600;
+            text-align: center;
+            border: none;
+        }
+
+        .emi-table td {
+            padding: 12px;
+            text-align: center;
+            vertical-align: middle;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .emi-table tbody tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        .emi-table tbody tr:hover {
+            background-color: #eef5ff;
+            transition: all 0.2s ease;
+        }
+
+    .amount {
+        font-weight: 600;
+        color: #198754;
+    }
+
+    .status {
+        padding: 6px 12px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 600;
+        display: inline-block;
+    }
+
+    .paid {
+        background: #d1e7dd;
+        color: #0f5132;
+    }
+
+    .pending {
+        background: #fff3cd;
+        color: #664d03;
+    }
+
+    .overdue {
+        background: #f8d7da;
+        color: #842029;
+    }
+</style>
+<div style="margin-bottom:15px;">
+    <label><strong>Status:</strong></label>
+    <select id="statusFilter" class="form-select" style="width:200px;display:inline-block;">
+        <option value="">All</option>
+        <option value="Paid">Paid</option>
+        <option value="Pending">Pending</option>
+    </select>
+</div>
+<div class="emi-container">
+    <table id="myTable" class="emi-table">
+        <thead>
+            <tr>
+                <th>Installment No</th>
+                <th>Due Date</th>
+                <th>Loan Type</th>
+                <th>EMI Amount</th>
+                <th>Principal Amount</th>
+                <th>Interest Amount</th>
+                <th>Opening Balance</th>
+                <th>Closing Balance</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.InstallmentNo</td>
+                    <td>@item.DueDate.ToString("dd-MM-yyyy")</td>
+                    <td>@item.LoanAccount.LoanDeal.LoanType.LoanTypeName</td>
+
+                    <td class="amount">₹ @item.EMIAmount</td>
+                    <td>₹ @item.PrincipalAmount</td>
+                    <td>₹ @item.InterestAmount</td>
+                    <td>₹ @item.OpeningBalance</td>
+                    <td>₹ @item.ClosingBalance</td>
+
+                    <td>
+                        <span class="status @item.EMIStatus.ToLower()">
+                            @item.EMIStatus
+                        </span>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<link rel="stylesheet" href="https://cdn.datatables.net/2.3.8/css/dataTables.dataTables.min.css" />
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.datatables.net/2.3.8/js/dataTables.min.js"></script>
+
+
+<script>
+    $(function () {
+
+    var table = new DataTable('#myTable');
+
+    $('#statusFilter').on('change', function () {
+    var value = $(this).val();
+    table.column(8).search(value).draw();
+    });
+
+    });
+</script>

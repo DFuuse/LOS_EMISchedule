@@ -3,3 +3,9 @@ Invalid column name 'InterestRate'.
 Invalid column name 'RejectionReason'.
 [28-05-2026 23:28:39] InvalidOperationException: Endpoint LOS.Controllers.OfficerController.Dashboard (LOS) contains authorization metadata, but a middleware was not found that supports authorization.
 Configure your application startup by adding app.UseAuthorization() in the application startup code. If there are calls to app.UseRouting() and app.UseEndpoints(...), the call to app.UseAuthorization() must go between them.
+[30-05-2026 20:26:46] InvalidOperationException: The view 'Index' was not found. The following locations were searched:
+/Views/EMISchedule/Index.cshtml
+/Views/Shared/Index.cshtml
+[30-05-2026 20:26:49] InvalidOperationException: The view 'Index' was not found. The following locations were searched:
+/Views/EMISchedule/Index.cshtml
+/Views/Shared/Index.cshtml

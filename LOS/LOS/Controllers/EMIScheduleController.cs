@@ -13,10 +13,10 @@ namespace LOS.Controllers
             this.schedule = schedule;
         }
 
-        public IActionResult Index()
+        public IActionResult UserEMISchedules()
         {
-            int customerId = 2;
-            //int customerId = Convert.ToInt32(User.FindFirst(ClaimTypes.NameIdentifier)?.Value);
+            //int customerId = 2;
+            int customerId = Convert.ToInt32(User.FindFirst(ClaimTypes.NameIdentifier)?.Value);
             var d = schedule.FetchEmiUser(customerId);
             return View(d);
         }

@@ -212,6 +212,7 @@
                         <li><a asp-controller="Loan" asp-action="MyLoans"><i class="fa-solid fa-hand-holding-dollar"></i>Apply Loan</a></li>
                         <li><a asp-controller="Customer" asp-action="TrackStatus"><i class="fa-solid fa-chart-line"></i>Track Status</a></li>
                         <li><a asp-controller="Cibil" asp-action="MyCibil"><i class="fa-solid fa-chart-pie"></i>CIBIL Report</a></li>
+                        <li><a asp-controller="EMISchedule" asp-action="UserEMISchedules"><i class="fa-solid fa-chart-pie"></i>EMI Schedules</a></li>
                     }
 
                     @if (User.IsInRole("Officer"))
@@ -220,6 +221,22 @@
                         <li><a asp-controller="Officer" asp-action="KycReviews"><i class="fa-solid fa-users"></i>Customer Details</a></li>
                         <li><a asp-controller="Officer" asp-action="LoanApplications"><i class="fa-solid fa-clock"></i>Loan Applications</a></li>
                         <li><a asp-controller="SanctionLetter" asp-action="Index"><i class="fa-solid fa-file-signature"></i>Sanction Letters</a></li>
+                        <li><i class="fa-solid fa-file-signature"></i>
+                                EMI Payments
+                                <ul>
+                                <li>
+                                    <a asp-controller="EMISchedule" asp-action="PendingPayment">
+                                        Pending Payments
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a asp-controller="EMISchedule" asp-action="EmiCollection">
+                                        EMI Collection
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
      
                     }
                 </ul>
